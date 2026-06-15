@@ -1,5 +1,2 @@
-# Firebase Studio
+The Gamified AI-Based Physiotherapy Exercise Tracker is an intelligent rehabilitation system that uses a webcam and AI-based pose detection to monitor and guide patients during exercises. It provides real-time feedback on posture accuracy and integrates gamification elements like points, badges, and streaks to improve user motivation. A key feature of the system is its AI-driven personalization, where it analyzes patient medical reports, injury type, and past performance to recommend suitable exercises and adjust difficulty levels dynamically. Built using React, Flask/Django, and MySQL, the system also stores performance data for progress tracking and remote monitoring, making physiotherapy more accessible, engaging, and effective.
 
-This is a NextJS starter in Firebase Studio.
-
-To get started, take a look at src/app/page.tsx.
